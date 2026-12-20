@@ -2,7 +2,7 @@
 
 Full-stack developer from Nepal. I have spent **6+ years** building web products with **PHP, Laravel and Vue.js**, including three years on the backend of a mobile app with **1M+ users**. I now work on a multi-tenant SaaS at Sociair.
 
-[Portfolio](https://laxman-adhikari.com.np) · [CV](https://laxman-adhikari.com.np/Laxman-Adhikari-Full-Stack-Developer.pdf) · [LinkedIn](https://linkedin.com/in/laxu-adhikari) · [Email](mailto:adhikarilaxman001@gmail.com)
+[Portfolio](https://laxman-adhikari.com.np) · [CV](https://laxman-adhikari.com.np/Laxman-Adhikari-Full-Stack-Developer.pdf) · [LinkedIn](https://linkedin.com/in/laxu-adhikari) · [Email](mailto:adhikarilaxu0001@gmail.com)
 
 ## Open source
 
