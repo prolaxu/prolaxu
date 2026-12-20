@@ -8,9 +8,9 @@ Full-stack developer from Nepal. I have spent **6+ years** building web products
 
 ### [swisseph-wasm](https://github.com/prolaxu/swisseph-wasm)
 
-[![downloads](https://img.shields.io/npm/dt/swisseph-wasm?label=total%20downloads)](https://www.npmjs.com/package/swisseph-wasm) [![monthly](https://img.shields.io/npm/dm/swisseph-wasm)](https://www.npmjs.com/package/swisseph-wasm) [![CI](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml/badge.svg)](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml)
+[![monthly](https://img.shields.io/npm/dm/swisseph-wasm)](https://www.npmjs.com/package/swisseph-wasm) [![CI](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml/badge.svg)](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml)
 
-The Swiss Ephemeris C library compiled to WebAssembly, with a typed JavaScript API for the browser and Node. CI checks the results against the original C library.
+The Swiss Ephemeris C library compiled to WebAssembly, with a typed JavaScript API for the browser and Node. CI checks the results against the original C library. **123,000+ npm downloads** so far.
 
 ### [laravel-intentql](https://github.com/prolaxu/laravel-intentql)
 
