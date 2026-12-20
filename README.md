@@ -1,69 +1,39 @@
-<div align="center">
+# Hi, I'm Laxman 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=415a77&height=120&section=header&text=Laxman%20Adhikari&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=Senior%20Full-Stack%20Developer%20%C2%B7%20Nepal%20%F0%9F%87%B3%F0%9F%87%B5&descAlignY=65&descSize=14" width="100%"/>
+Full-stack developer from Nepal. I have spent **6+ years** building web products with **PHP, Laravel and Vue.js**, including three years on the backend of a mobile app with **1M+ users**. I now work on a multi-tenant SaaS at Sociair.
 
-<p>
-  <a href="https://laxman-adhikari.com.np"><img src="https://img.shields.io/badge/Portfolio-laxman--adhikari.com.np-415a77?style=flat-square&logo=globe&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/laxu-adhikari"><img src="https://img.shields.io/badge/LinkedIn-laxu--adhikari-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:adhikarilaxu0001@gmail.com"><img src="https://img.shields.io/badge/Email-adhikarilaxu0001-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=prolaxu&label=Profile+Views&color=415a77&style=flat-square"/>
-</p>
+[Portfolio](https://laxman-adhikari.com.np) · [CV](https://laxman-adhikari.com.np/Laxman-Adhikari-Full-Stack-Developer.pdf) · [LinkedIn](https://linkedin.com/in/laxu-adhikari) · [Email](mailto:adhikarilaxman001@gmail.com)
 
-</div>
+## Open source
 
----
+### [swisseph-wasm](https://github.com/prolaxu/swisseph-wasm)
 
-### Namaste 🙏 I'm Laxman
+[![downloads](https://img.shields.io/npm/dt/swisseph-wasm?label=total%20downloads)](https://www.npmjs.com/package/swisseph-wasm) [![monthly](https://img.shields.io/npm/dm/swisseph-wasm)](https://www.npmjs.com/package/swisseph-wasm) [![CI](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml/badge.svg)](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml)
 
-Senior full-stack developer from Nepal with **5+ years** building scalable Laravel & Vue.js systems — from multi-tenant platforms to real-time apps serving **1M+ users**. Currently at **Sociair**, Kathmandu.
+The Swiss Ephemeris C library compiled to WebAssembly, with a typed JavaScript API for the browser and Node. CI checks the results against the original C library.
 
----
+### [laravel-intentql](https://github.com/prolaxu/laravel-intentql)
 
-### 🛠 Stack
+[![tests](https://github.com/prolaxu/laravel-intentql/actions/workflows/tests.yml/badge.svg)](https://github.com/prolaxu/laravel-intentql/actions/workflows/tests.yml)
 
-**Backend**
-`PHP` `Laravel` `Node.js` `Go` `Python`
+Ask a Laravel database questions in plain English. The language model only fills in a query plan, which is validated against the real schema. It never writes SQL.
 
-**Frontend**
-`Vue.js` `Nuxt 3` `TypeScript` `Tailwind CSS` `Flutter`
+### [osync](https://github.com/prolaxu/osync)
 
-**Data & Infra**
-`MySQL` `MongoDB` `Redis` `Linux` `CI/CD` `WebAssembly` `HLS/RTMP`
+[![tests](https://github.com/prolaxu/osync/actions/workflows/tests.yml/badge.svg)](https://github.com/prolaxu/osync/actions/workflows/tests.yml)
 
----
+Offline-first, two-way sync between Laravel and on-device SQLite. Conflicts resolve correctly even when a phone's clock is wrong. The Flutter client is [osync-dart](https://github.com/prolaxu/osync-dart).
 
-### 📌 Pinned Projects
+### [flash-cv-extractor](https://github.com/prolaxu/flash-cv-extractor)
 
-| | Project | What it does | Lang |
-|---|---|---|---|
-| 🪐 | [**swisseph-wasm**](https://github.com/prolaxu/swisseph-wasm) ⭐ 34 · 🍴 7 | Swiss Ephemeris compiled to WASM — professional astronomical & astrological calculations in JavaScript | JS |
-| 📱 | [**flutter-kit**](https://github.com/prolaxu/flutter-kit) | JSON-driven Flutter renderer. Define UI in PHP, never write widgets — it builds every screen, route and store at runtime | Dart |
-| 🐘 | [**flutter-php**](https://github.com/prolaxu/flutter-php) | Build Flutter UIs entirely from PHP. Your app lives in `app/MobileUI/` — paired with Flutter Kit | PHP |
-| 📡 | [**go-live**](https://github.com/prolaxu/go-live) | Ingests RTMP streams (OBS etc.), segments to HLS, uploads to Bunny CDN, serves playlist URLs to clients | Go |
-| 📄 | [**open-resume-pdf-parser**](https://github.com/prolaxu/open-resume-pdf-parser) | Standalone TS library for extracting structured resume data from PDF files | TS |
-| 📖 | [**openapi-docs-generator**](https://github.com/prolaxu/openapi-docs-generator) ⭐ 1 | CLI tool that auto-generates OpenAPI 3.0 docs from JS/TS source by parsing JSDoc & OpenAPI annotations | JS |
+Turns CV PDFs into structured data, with a PDF engine written in Rust and compiled to WebAssembly.
 
----
+## Side project
 
-### 📊 Stats
+I lead development of [AstroBaje](https://astrobaje.com), an astrology app with 12,000+ downloads: a Laravel API, Flutter apps, a Nuxt website and a Rust chart engine shared by the server and the phone.
 
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs?username=prolaxu&layout=compact&hide_border=true&theme=default&langs_count=8"/>
-  &nbsp;
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=prolaxu&show_icons=true&hide_border=true&theme=default&count_private=true&hide_rank=false"/>
-</div>
+## What I work with
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prolaxu&theme=flat&no-frame=true&column=6&margin-w=8"/>
-</div>
-
----
-
-### 🤝 Connect
-
-<a href="https://linkedin.com/in/laxu-adhikari"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://instagram.com/laxu_adhikari"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/prolaxu"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=white"/></a>
-<a href="https://laxman-adhikari.com.np"><img src="https://img.shields.io/badge/Portfolio-415a77?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=415a77&height=80&section=footer" width="100%"/>
+**Backend:** PHP, Laravel, Node.js, MySQL, PostgreSQL, Redis  
+**Frontend and mobile:** Vue.js, Nuxt, TypeScript, Tailwind CSS, Flutter  
+**Also:** Rust, WebAssembly, Docker, Linux, Claude Code
