@@ -6,6 +6,24 @@ Full-stack developer from Nepal. I have spent **6+ years** building web products
 
 ## Open source
 
+### [ruvi](https://github.com/prolaxu/ruvi)
+
+[![crates.io](https://img.shields.io/crates/v/ruvi)](https://crates.io/crates/ruvi) [![CI](https://github.com/prolaxu/ruvi/actions/workflows/ci.yml/badge.svg)](https://github.com/prolaxu/ruvi/actions/workflows/ci.yml)
+
+Native desktop apps in Rust, written like Vue: one binary, drawn on the GPU, no browser inside. In beta.
+
+### [AstroEph](https://github.com/Astroeph/astroeph)
+
+Planet positions, houses and eclipses from NASA JPL data, in safe Rust. Also for Python, PHP, Node.js, browsers, Java, Dart, Swift and C.
+
+### [Nitya Panchang](https://github.com/prolaxu/nitya-panchang)
+
+A Hindu panchang for any place in the world, offline and in 14 languages, for [Linux, Windows and Mac](https://github.com/prolaxu/nitya-panchang/releases/latest). Built with ruvi and AstroEph.
+
+### [Pixavel](https://github.com/prolaxu/pixavel-php)
+
+Write Flutter pages in PHP: one page of an app you already have, or the whole app.
+
 ### [swisseph-wasm](https://github.com/prolaxu/swisseph-wasm)
 
 [![monthly](https://img.shields.io/npm/dm/swisseph-wasm)](https://www.npmjs.com/package/swisseph-wasm) [![CI](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml/badge.svg)](https://github.com/prolaxu/swisseph-wasm/actions/workflows/ci.yml)
@@ -34,6 +52,6 @@ I lead development of [AstroBaje](https://astrobaje.com), an astrology app with 
 
 ## What I work with
 
-**Backend:** PHP, Laravel, Node.js, MySQL, PostgreSQL, Redis  
+**Backend:** Rust, PHP, Laravel, Node.js, MySQL, PostgreSQL, Redis  
 **Frontend and mobile:** Vue.js, Nuxt, TypeScript, Tailwind CSS, Flutter  
-**Also:** Rust, WebAssembly, Docker, Linux, Claude Code
+**Also:** WebAssembly, Docker, Linux, Claude Code
